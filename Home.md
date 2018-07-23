@@ -1,11 +1,11 @@
-# Welcome to the OpenTimer Cookbook!
+# Welcome to the OpenTimer Wiki!
 
-OpenTimer cookbook is under construction.  Please check back later!
+OpenTimer wiki is under construction.  Please check back later!
 
 ## OpenTimer Architecture
 ## Install OpenTimer
 ## Import OpenTimer to Your Project
 ## OpenTimer Shell
-## Application Programming Level
+## Application Programming Interface
 ## Input/Output Support
 ## TODO List and Requested Features
