@@ -1,5 +1,4 @@
 # Welcome to the OpenTimer Cookbook!
------------------------------------
 
 OpenTimer cookbook is under construction.  Please check back later!
 
