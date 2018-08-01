@@ -8,4 +8,5 @@ OpenTimer wiki is under construction.  Please check back later!
 ## OpenTimer Shell
 ## Application Programming Interface
 ## Input/Output Support
-## TODO List and Requested Features
+## Wish List
+## Frequently Asked Questions
