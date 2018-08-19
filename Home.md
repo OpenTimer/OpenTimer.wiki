@@ -12,7 +12,7 @@ Many pages are still under construction. Please stayed tune.
 ## OpenTimer API
 
 ## Input/Output Support
-+ [Verilog Netlist](Verilog-Netlist.md)
-+ [Synopsys Design Constraint](Synopsys-Design-Constraint.md)
++ [Verilog Netlist](Verilog-Netlist)
++ [Synopsys Design Constraint](Synopsys-Design-Constraint)
 
 ## Frequently Asked Questions
