@@ -1,4 +1,4 @@
-# Welcome to the OpenTimer Wiki! <img align="right" width="10%" src="image/logo.png">
+# Welcome to the OpenTimer Wiki!
 
 OpenTimer wiki provides detailed explanation about 
 software architecture, shell commands, C++ API, and input/output supports.

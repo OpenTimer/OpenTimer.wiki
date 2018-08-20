@@ -51,19 +51,19 @@ The following example describes a valid verilog format for OpenTimer.
 
 ```verilog
 module simple (
-inp1,
-inp2,
-clock,
-out
+inp1,             // port inp1
+inp2,             // port inp1
+clock,            // port clock
+out               // port out
 );
 
 // Start PIs
-input inp1;
-input inp2;
-input clock;
+input inp1;       // declare the inp1 direction
+input inp2;       // declare the inp2 direction
+input clock;      // declare the clock direction
 
 // Start POs
-output out;
+output out;       // deckare the out direction
 
 // Start wires
 wire n1;
@@ -84,6 +84,19 @@ NOR2_X1 u4 ( .a(n1), .b(n3), .o(n2) );
 
 endmodule
 ```
+
+# Work In Progress
+
+We are currently improving OpenTimer's capability of parsing verilog files.
+These include:
+
++ Array syntax and bus declaration.
++ Hierarchical designs with multiple modules.
+
+
+
+
+
 
 
 
