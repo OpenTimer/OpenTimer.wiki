@@ -47,15 +47,10 @@ Connection between instances are described in terms of wire-pin mapping.
 
 ## Example
 
-The following example describes a valid verilog format for OpenTimer.
+The following example demonstrates a valid verilog format for OpenTimer.
 
 ```verilog
-module simple (
-inp1,             // port inp1
-inp2,             // port inp1
-clock,            // port clock
-out               // port out
-);
+module simple (inp1, inp2, clock, out);
 
 // Start PIs
 input inp1;       // declare the inp1 direction
@@ -95,6 +90,7 @@ These include:
 
 
 
+* * *
 
 
 
