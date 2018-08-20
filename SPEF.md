@@ -1,7 +1,7 @@
 # Standard Parasitic Exchange Format (SPEF)
 
 OpenTimer reads parasitics of a net set as a resistive-capacitive (RC) network. 
-Each RC network is described in a [Standard Parasitic Exchange Format (SPEF)][SPEF-Wiki] file.
+Each RC network is described in a [Standard Parasitic Exchange Format (SPEF)][SPEF Wiki] file.
 If the connection does not have parasitics, then the delay is zero and the output
 slew is euqal to the input slew.
 
@@ -96,13 +96,42 @@ The example below demonstrates a valid SPEF file for OpenTimer.
 *END
 ```
 
-The example above defines a net *inp2* (mapped to \*1) with a total lumped
-capacitance of 2 femto farads (fF).
+<p>
+<img src="image/spef_example.png" width="50%">
+Parasitics of net inp2.
+</p>
 
+
+The example above defines a RC network *inp2* with a total lumped
+capacitance of 2 femto farads (fF). The name mapped section defines:
++ inp2 to be referred by its name or by \*1
+
+The connection section defines:
++ Port pin inp2 with input direction
++ Internal pin u1:b with input direction
+
+inp2 as a primary input port and u1:b as an internal
+input pin.
+The capacitor section defines:
++ 0.2 fF capacitor between primary input pin inp2 and GND
++ 0.5 fF capacitor between SPEF-specific intermediate node inp2:1 and GND
++ 0.4 fF capacitor between SPEF-specific intermediate node inp2:2 and GND
++ 0.9 fF capacitor between u1:b and GND
+
+The resistor section defines:
++ 1.4 kOhm resistor between primary input pin inp2 and inp2:1
++ 1.5 kOhm resistor between SPEF-specific intermediate nodes inp2:1 and inp2:2
++ 1.6 kOhm resistor between SPEF-specific intermediate node inp2:2 and u1:b
+
+
+
+## Reference
+- [Standard Parasitic Exchange Format][SPEF Wiki]
+- [2015 ACM TAU Timing Analysis Contest][TAU15]
 
 * * *
 
-[SPEF-Wiki]:    https://en.wikipedia.org/wiki/Standard_Parasitic_Exchange_Format
+[SPEF Wiki]:    https://en.wikipedia.org/wiki/Standard_Parasitic_Exchange_Format
 [Parser-SPEF]:  https://github.com/OpenTimer/Parser-SPEF
-
+[TAU15]:        https://sites.google.com/site/taucontest2015/
 
