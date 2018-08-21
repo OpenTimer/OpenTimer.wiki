@@ -83,7 +83,7 @@ endmodule
 # Work In Progress
 
 We are currently improving OpenTimer's capability of parsing verilog files.
-These include:
+This includes:
 
 + Array syntax and bus declaration.
 + Hierarchical designs with multiple modules.

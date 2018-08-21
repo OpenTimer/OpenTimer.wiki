@@ -123,6 +123,12 @@ The resistor section defines:
 + 1.5 kOhm resistor between SPEF-specific intermediate nodes inp2:1 and inp2:2
 + 1.6 kOhm resistor between SPEF-specific intermediate node inp2:2 and u1:b
 
+# Work In Progress
+
+We are currently improving OpenTimer's capability of handling parasitics. 
+This includes:
+
++ Coupling capacitor support (currently we handle only ground capacitor)
 
 
 ## Reference
