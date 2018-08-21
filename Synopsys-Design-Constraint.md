@@ -9,9 +9,9 @@ for synthesis, clocking, timing, power, test, and area.
 
 OpenTimer uses open-source SDC parser provided by 
 [Synopsys Technology Access Program][Synopsys TAP-in].
-Even though OpenTimer can parse a complete SDC file,
+Even if OpenTimer can parse a complete SDC file,
 it supports a limited set of commands for now.
-The table below lists them:
+The table below lists all of them:
 
 | Command | Type | Description |
 | :--: | :--: | :--: |
