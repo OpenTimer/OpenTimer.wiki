@@ -14,7 +14,7 @@ it supports a limited set of commands for now.
 The table below lists all of them:
 
 | Command | Type | Description |
-| :--: | :--: | :--: |
+| -- | -- | -- |
 | set_input_delay | timing constraint | sets input delay on an input port relative to a clock signal |
 | set_output_delay | timing constraint | sets output delay on an output port relative to a clock signal |
 | create_clock | timing constraint | creates a clock and defines its waveform in the current design |
