@@ -50,15 +50,15 @@ Connection between instances are described in terms of wire-pin mapping.
 The following example demonstrates a valid verilog format for OpenTimer.
 
 ```verilog
-module simple (inp1, inp2, clock, out);
+module simple (inp1, inp2, tau2015_clk, out);
 
 // Start PIs
-input inp1;       // declare the inp1 direction
-input inp2;       // declare the inp2 direction
-input clock;      // declare the clock direction
+input inp1;           // declare the inp1 direction
+input inp2;           // declare the inp2 direction
+input tau2015_clk;    // declare the clock direction
 
 // Start POs
-output out;       // deckare the out direction
+output out;           // deckare the out direction
 
 // Start wires
 wire n1;
@@ -67,12 +67,12 @@ wire n3;
 wire n4;
 wire inp1;
 wire inp2;
-wire clock;
+wire tau2015_clk;
 wire out;
 
 // Start cells
 NAND2_X1 u1 ( .a(inp1), .b(inp2), .o(n1) );
-DFF_X80 f1 ( .d(n2), .ck(clock), .q(n3) );
+DFF_X80 f1 ( .d(n2), .ck(tau2015_clk), .q(n3) );
 INV_X1 u2 ( .a(n3), .o(n4) );
 INV_X2 u3 ( .a(n4), .o(out) );
 NOR2_X1 u4 ( .a(n1), .b(n3), .o(n2) );
@@ -80,10 +80,37 @@ NOR2_X1 u4 ( .a(n1), .b(n3), .o(n2) );
 endmodule
 ```
 
+<p>
+<img src="image/verilog_example.png" width="60%">
+Diagram of the design.
+</p>
+
+The example declares a module *simple* with four ports:
++ primary input port inp1
++ primary input port inp2
++ primary input port tau2015_clk
++ primary output port out
+
+The design contains eight nets for internal connections:
++ wire n1 connecting instance u1 and instance u4
++ wire n2 connecting instance f1 and instance u4
++ wire n3 connecting instance f1, instance u2, and instance u4
++ wire n4 connecting instance u2 and instance u3 
++ wire inp1 connecting primary input port inp1 and instance u1
++ wire inp2 connecting primary input port inp2 and instance u1
++ wire out connecting primary output port out and instance u3
+
+The design uses five cells:
++ instance u1 of cell NAND2_X1, connecting to instance u4 and ports inp1 and inp2
++ instance f1 of cell DFF_X80, connecting to ports tau2015_clk, instances u4 and u2
++ instance u2 of cell INV_X1, connecting to instances f1 and u3
++ instance u3 of cell INV_X2, connecting to instance u2 and port out
++ instance u4 of cell NOR2_X1, connecting to instances u1 and f1
+
 # Work In Progress
 
 We are currently improving OpenTimer's capability of parsing verilog files.
-This includes:
+This includes support for:
 
 + Array syntax and bus declaration.
 + Hierarchical designs with multiple modules.
