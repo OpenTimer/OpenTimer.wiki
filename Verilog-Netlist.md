@@ -81,7 +81,7 @@ endmodule
 ```
 
 <p>
-<img src="image/verilog_example.png" width="60%">
+<img src="image/verilog_example.png" width="70%">
 Diagram of the design.
 </p>
 
