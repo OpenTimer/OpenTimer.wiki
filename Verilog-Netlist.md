@@ -118,7 +118,7 @@ This includes support for:
 
 
 ## Reference
-- [2015 ACM TAU Timing Analysis Contest][TAU15]
+1. [2015 ACM TAU Timing Analysis Contest][TAU15]
 
 * * *
 

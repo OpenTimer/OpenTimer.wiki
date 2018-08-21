@@ -125,8 +125,8 @@ The resistor section defines:
 
 
 ## Reference
-- [Standard Parasitic Exchange Format][SPEF Wiki]
-- [2015 ACM TAU Timing Analysis Contest][TAU15]
+1. [Standard Parasitic Exchange Format][SPEF Wiki]
+2. [2015 ACM TAU Timing Analysis Contest][TAU15]
 
 * * *
 
