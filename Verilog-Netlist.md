@@ -40,8 +40,8 @@ end module                  // end module definition
 
 The admissible structure of the verilog file is to start with a module declaration, 
 which defines the module interface with name `<circuit_name>`.
-The input and output pins are explicitly declared with the keywords **input** and **output**.
-The internal nets are declared with the keyword **wire**.
+The input and output pins are explicitly declared with the keywords `input` and `output`.
+The internal nets are declared with the keyword `wire`.
 For each instance, `cell_type` and every cell pin `pin_name` should be found in the library.
 Connection between instances are described in terms of wire-pin mapping.
 
@@ -86,26 +86,26 @@ Diagram of the design.
 </p>
 
 The example declares a module *simple* with four ports:
-+ primary input port inp1
-+ primary input port inp2
-+ primary input port tau2015_clk
-+ primary output port out
++ primary input port `inp1`
++ primary input port `inp2`
++ primary input port `tau2015_clk`
++ primary output port `out`
 
 The design contains eight nets for internal connections:
-+ wire n1 connecting instance u1 and instance u4
-+ wire n2 connecting instance f1 and instance u4
-+ wire n3 connecting instance f1, instance u2, and instance u4
-+ wire n4 connecting instance u2 and instance u3 
-+ wire inp1 connecting primary input port inp1 and instance u1
-+ wire inp2 connecting primary input port inp2 and instance u1
-+ wire out connecting primary output port out and instance u3
++ wire `n1` connecting instance `u1` and instance `u4`
++ wire `n2` connecting instance `f1` and instance `u4`
++ wire `n3` connecting instance `f1`, instance `u2`, and instance `u4`
++ wire `n4` connecting instance `u2` and instance `u3` 
++ wire `inp1` connecting primary input port `inp1` and instance `u1`
++ wire `inp2` connecting primary input port `inp2` and instance `u1`
++ wire `out` connecting primary output port `out` and instance `u3`
 
 The design uses five cells:
-+ instance u1 of cell NAND2_X1, connecting to instance u4 and ports inp1 and inp2
-+ instance f1 of cell DFF_X80, connecting to ports tau2015_clk, instances u4 and u2
-+ instance u2 of cell INV_X1, connecting to instances f1 and u3
-+ instance u3 of cell INV_X2, connecting to instance u2 and port out
-+ instance u4 of cell NOR2_X1, connecting to instances u1 and f1
++ instance `u1` of cell `NAND2_X1`, connecting to instance `u4` and ports `inp1` and `inp2`
++ instance `f1` of cell `DFF_X80`, connecting to port `tau2015_clk`, instances `u4` and `u2`
++ instance `u2` of cell `INV_X1`, connecting to instances `f1` and `u3`
++ instance `u3` of cell `INV_X2`, connecting to instance `u2` and port `out`
++ instance `u4` of cell `NOR2_X1`, connecting to instances `u1` and `f1`
 
 # Work In Progress
 
